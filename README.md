@@ -1,3 +1,9 @@
+# XARION / Reconner
+
+A maintained copy in the XARION project collection. The existing contributor history and license notices are preserved. Changes made in this copy will be documented here when verified.
+
+---
+
 <p align="center">
   <img src="assets/reconner-hero-v5.png" alt="Reconner — Attack Surface Intelligence" width="100%">
 </p>
