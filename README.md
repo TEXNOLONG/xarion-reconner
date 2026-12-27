@@ -1,6 +1,10 @@
 # XARION / Reconner
 
-A maintained copy in the XARION project collection. The existing contributor history and license notices are preserved. Changes made in this copy will be documented here when verified.
+> Self-hosted bug-bounty platform — verification-first recon & DAST, continuous monitoring. Your data stays on your machine.
+
+**Go** &nbsp;·&nbsp; **MIT** &nbsp;·&nbsp; XARION project collection
+
+This repository keeps the existing license and copyright notices. Project-specific changes in this copy will be documented as they are verified.
 
 ---
 
